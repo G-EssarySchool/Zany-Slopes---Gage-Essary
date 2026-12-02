@@ -1,0 +1,4 @@
+repository "Zany Slopes - Gage Essary/Zany Slopes - Gage Essary@2476043953378@cloud"
+  path "/"
+    br "/main"
+    co "/main"
